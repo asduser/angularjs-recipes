@@ -14,6 +14,29 @@ https://github.com/asduser/angularjs-recipes/blob/master/Angular_ViewingAround.p
 
 ---
 
+## Table of Contents
+
+1. [Decrease the HTML confusion](#1-decrease-the-html-confusion)
+2. [Don't forget about ng-include](#2-dont-forget-about-ng-include)
+3. [Explicit named variables](#3-explicit-named-variables)
+4. [Project architecture](#4-project-architecture)
+5. [Designation Components](#5-designation-components)
+6. [Use filters](#6-use-filters)
+7. [Controller logic division](#7-controller-logic-division)
+8. [Controller naming](#8-controller-naming)
+9. [Helpers](#9-helpers)
+10. [Useful directives](#10-useful-directives)
+11. [Constants](#11-constants)
+12. [Utils](#12-utils)
+13. [Libraries](#13-libraries)
+14. [Modals](#14-modals)
+15. [Application Settings](#15-application-settings)
+16. [webApi module](#16-webapi-module)
+17. [Repositories](#17-repositories)
+18. [Useful links](#18-useful-links)
+
+* [Licence](#licence)
+
 ## 1. Decrease the HTML confusion.
 
 **Description:**
@@ -552,7 +575,7 @@ this.checkResponse = function(response, message) {
 
 ```
 
-### 18. Useful links.
+## 18. Useful links.
 
 * https://github.com/asduser/webApi-angularjs - webApi RESTful module. *Powerful and flexible tool to work with $http*.
 * https://github.com/asduser/form-validator - html forms validator. *A special directive which provides functionality to work with html forms*.
