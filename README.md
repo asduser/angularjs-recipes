@@ -1,4 +1,4 @@
-# AngularJS Recipes
+# AngularJS Recipes: Project Structure
 
 **A free, practical guide to keeping AngularJS 1.x applications readable and maintainable.**
 
