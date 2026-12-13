@@ -1,4 +1,4 @@
-# AngularJS Recipes: Project Architecture
+# AngularJS Recipes: Project Structure
 
 [← Back to README](README.md) · [Download PDF](https://github.com/asduser/angularjs-recipes/raw/master/Angular_ViewingAround.pdf)
 
